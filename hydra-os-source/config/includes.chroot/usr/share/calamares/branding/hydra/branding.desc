@@ -1,0 +1,26 @@
+---
+componentName: hydra
+
+strings:
+    productName:         "Hydra OS"
+    shortProductName:    "Hydra OS"
+    version:             "v1"
+    shortVersion:        "v1"
+    versionedName:       "Hydra OS v1"
+    shortVersionedName:  "Hydra OS v1"
+    bootloaderEntryName: "Hydra OS"
+    productUrl:          "https://example.invalid/hydra-os"
+    supportUrl:          "https://example.invalid/hydra-os/support"
+    knownIssuesUrl:      "https://example.invalid/hydra-os/issues"
+    releaseNotesUrl:     "https://example.invalid/hydra-os/releases"
+
+images:
+    productLogo:         "logo.svg"
+    productIcon:         "logo.svg"
+    productWelcome:      "welcome.svg"
+
+style:
+    sidebarBackground:   "#111827"
+    sidebarText:         "#F9FAFB"
+    sidebarTextSelect:   "#38BDF8"
+

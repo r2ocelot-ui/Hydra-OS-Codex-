@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Hydra OS welcome">
+  <rect width="960" height="540" fill="#111827"/>
+  <rect x="80" y="96" width="800" height="348" rx="28" fill="#1F2937"/>
+  <path d="M190 330V190h42v54h116v-54h42v140h-42v-54H232v54h-42z" fill="#38BDF8"/>
+  <text x="440" y="250" font-family="Arial, sans-serif" font-size="54" fill="#F9FAFB">Hydra OS</text>
+  <text x="442" y="304" font-family="Arial, sans-serif" font-size="26" fill="#CBD5E1">Linux familiar, moderno y directo</text>
+</svg>
+

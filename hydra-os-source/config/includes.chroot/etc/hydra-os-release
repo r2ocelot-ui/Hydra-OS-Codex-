@@ -1,0 +1,9 @@
+NAME="Hydra OS"
+VERSION="v1"
+ID=hydra
+ID_LIKE=debian
+PRETTY_NAME="Hydra OS v1"
+HOME_URL="https://example.invalid/hydra-os"
+SUPPORT_URL="https://example.invalid/hydra-os/support"
+BUG_REPORT_URL="https://example.invalid/hydra-os/issues"
+

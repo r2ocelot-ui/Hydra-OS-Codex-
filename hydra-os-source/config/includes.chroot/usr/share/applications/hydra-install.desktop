@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Install Hydra OS
+Name[es]=Instalar Hydra OS
+Comment=Install Hydra OS on this computer
+Comment[es]=Instalar Hydra OS en este equipo
+Exec=pkexec calamares
+Icon=calamares
+Terminal=false
+Categories=System;
+

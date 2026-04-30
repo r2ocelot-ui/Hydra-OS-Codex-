@@ -1,0 +1,11 @@
+# Gaming and multimedia support
+mesa-vulkan-drivers
+vulkan-tools
+libgl1-mesa-dri
+gamemode
+mangohud
+lutris
+wine
+winetricks
+steam-installer
+

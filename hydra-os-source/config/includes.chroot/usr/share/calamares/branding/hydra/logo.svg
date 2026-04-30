@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Hydra OS">
+  <rect width="256" height="256" rx="48" fill="#111827"/>
+  <path d="M62 176V80h28v36h76V80h28v96h-28v-36H90v36H62z" fill="#38BDF8"/>
+  <path d="M50 196h156v18H50z" fill="#F9FAFB" opacity=".92"/>
+</svg>
+
